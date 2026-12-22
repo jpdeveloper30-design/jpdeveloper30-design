@@ -1,16 +1,21 @@
-## Hi there 👋
+# Olá, eu sou João Paulo Mendes
 
-<!--
-**jpdeveloper30-design/jpdeveloper30-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor Web | Automações IA n8n, Chatbots WhatsApp, HTML/CSS/JavaScript**
 
-Here are some ideas to get you started:
+Desenvolvo automações com inteligência artificial e sites para empresas em Uberlândia MG, na Center Info Computadores.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+
+- [cibot-automacoes](https://github.com/jpdeveloper30-design/cibot-automacoes) — atendimento WhatsApp com IA (Center Info/Fênix) e documentos no Drive
+- [site-center-info](https://github.com/jpdeveloper30-design/site-center-info) — site da Center Info Computadores
+- [site-fenix-copiadora](https://github.com/jpdeveloper30-design/site-fenix-copiadora) — site da Fênix Copiadora
+
+## Tecnologias
+
+- HTML · CSS · JavaScript
+- n8n · Evolution API · Google Gemini · PostgreSQL
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/jpdeveloper30/
+- Site: https://centerinfotecnologia.com.br
