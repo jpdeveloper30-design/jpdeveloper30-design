@@ -12,7 +12,7 @@ Desenvolvo automações com inteligência artificial e sites para empresas em Ub
 
 ## Tecnologias
 
-- HTML · CSS · JavaScript
+- HTML · CSS · JavaScript · Python
 - n8n · Evolution API · Google Gemini · PostgreSQL
 
 ## Contato
