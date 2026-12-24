@@ -1,8 +1,10 @@
 # Olá, eu sou João Paulo Mendes
 
-**Desenvolvedor Web | Automações IA n8n, Chatbots WhatsApp, HTML/CSS/JavaScript**
+**Desenvolvedor Web | Automações IA, Python e n8n, Chatbots WhatsApp, HTML/CSS/JavaScript**
 
 Desenvolvo automações com inteligência artificial e sites para empresas em Uberlândia MG, na Center Info Computadores.
+
+Curso concluído: IA Generativa com Python (Hashtag).
 
 ## Projetos
 
